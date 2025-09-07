@@ -34,7 +34,7 @@ const page = () => {
           </Button>              
         </div>
         <div className='flex  justify-center'>
-          <img src="/images/container.png" alt="" className=''/>
+          <img src="/images/container.png" alt="container-img" className=''/>
         </div>
 
       </section>
