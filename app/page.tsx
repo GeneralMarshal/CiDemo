@@ -1,103 +1,72 @@
-import Image from "next/image";
-
-export default function Home() {
+import React from 'react'
+import Header from '@/components/Header'
+import RotatingText from '@/app/components/RotatingText'
+import TextMarquee from '@/app/components/TextMarquee'
+import { Button } from '@/components/ui/button'
+import { ArrowRight } from 'lucide-react'
+import VisionCard from '@/app/components/VisionCard'
+import OurVisionPage from './OurVisionPage'
+import BlueBanner from './BlueBanner'
+import FlipSection from './FlipSection'
+import MeasureCard from './components/MeasureCard'
+import Footer from '@/components/Footer'
+const page = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div>
+      <Header/>
+      <section className=' flex mt-16 px-7'>
+        <div className=' w-1/2'>
+          <div className="text-6xl w-full font-bold flex flex-col items-baseline gap-2 mb-4">
+            <div>
+              Your organisation's neural 
+            </div>
+            <div className='flex gap-6'>
+              network: 
+              <RotatingText />
+            </div>
+          </div>
+          <p className='text-[#4b5563] w-[75%]'>
+            Predictive intelligence that acts as your company's nervous system sensing burnout signals, forecasting productivity patterns, and building resilient teams through data-driven insights.
+          </p>
+          <Button className=' flex gap-2 bg-[#6366f1] h-12 w-[190px] py-2 text-sm font-light mt-16 '>
+            Book Demo
+            <ArrowRight className='w-4'/>
+          </Button>              
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        <div className='flex  justify-center'>
+          <img src="/images/container.png" alt="" className=''/>
+        </div>
+
+      </section>
+      <div className=' flex mx-7 pt-[100px] gap-4 overflow-hidden'>
+          <p className=' font-semibold text-2xl whitespace-nowrap'>Backed by the best:</p>
+          <TextMarquee/>
+      </div>
+      <OurVisionPage/>
+      <BlueBanner/>
+      <FlipSection/>
+      <section className=' h-[80vh] flex flex-col items-center bg-[linear-gradient(180deg,rgba(238,242,255,0.3)_0%,#ffffff_100%)]'>
+        <p className=' font-semibold text-3xl mb-5 mt-24'>Measurable results that transforms organizations</p>
+        <p className='text-center text-[#4b5563] max-w-[750px] mb-16'>Our customers report significant improvements across key organizational health metrics after implementing Ciyfr.</p>
+        <div className=' flex gap-4'>
+          <MeasureCard/>
+          <MeasureCard/>
+          <MeasureCard/>
+        </div>
+      </section>
+      <section className=' h-[70vh] bg-slate-100 text-[#ffffff] flex items-center px-5 py-16'>
+        <div className='flex flex-col items-center h-full rounded-2xl w-full bg-[radial-gradient(circle,#000000_0%,#000000_25%,#0a0d0f_25%,#0a0d0f_50%,#141a1f_50%,#141a1f_75%,#1f2933_75%,#1f2933_100%)]'>
+          <p className=' text-4xl mb-5 mt-24'>Ready to transform your team?</p>
+          <p className=' max-w-[600px] text-center mb-4'>Join thousands of forward-thinking organizations creating healthier, more productive workplaces with Ciyfr.</p>
+          <Button className=' bg-[#6366f1] h-13 w-[194px]'>
+            Book Demo
+            <ArrowRight className=' h-4 w-4 '/>
+          </Button>
+        </div>
+      </section>
+      <Footer/>
     </div>
-  );
+  )
 }
+
+export default page
