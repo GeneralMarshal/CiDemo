@@ -10,6 +10,7 @@ import BlueBanner from './BlueBanner'
 import FlipSection from './FlipSection'
 import MeasureCard from './components/MeasureCard'
 import Footer from '@/components/Footer'
+import Image from 'next/image'
 const page = () => {
   return (
     <div>
@@ -28,13 +29,13 @@ const page = () => {
           <p className='text-[#4b5563] w-[75%]'>
             Predictive intelligence that acts as your company's nervous system sensing burnout signals, forecasting productivity patterns, and building resilient teams through data-driven insights.
           </p>
-          <Button className=' flex gap-2 bg-[#6366f1] h-12 w-[190px] py-2 text-sm font-light mt-16 '>
+          <Button className=' flex gap-2 bg-[#6366f1] h-12 w-[190px] py-2 text-sm font-light mt-16 text-[#ffffff]'>
             Book Demo
             <ArrowRight className='w-4'/>
           </Button>              
         </div>
         <div className='flex  justify-center'>
-          <img src="/images/container.png" alt="container-img" className=''/>
+          <Image src="/images/container.png" alt="container-img" width={540} height={348} />
         </div>
 
       </section>

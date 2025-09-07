@@ -27,7 +27,7 @@ const Header = () => {
           </li>
         </ul>
       </div>
-      <Button className=' ml-auto px-12 py-2 text-sm font-light'>
+      <Button className=' ml-auto px-12 py-2 text-sm font-light bg-black text-white'>
         Sign In
       </Button>
     </div>
