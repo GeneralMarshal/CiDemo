@@ -17,7 +17,7 @@ const page = () => {
       <Header/>
       <section className=' flex mt-16 px-7'>
         <div className=' w-1/2'>
-          <div className="text-6xl w-full font-bold flex flex-col items-baseline gap-2 mb-4">
+          <div className="text-6xl w-full  flex flex-col items-baseline gap-2 mb-4">
             <div>
                <RotatingText />
             </div>
@@ -50,10 +50,10 @@ const page = () => {
           <MeasureCard/>
         </div>
       </section>
-      <section className=' h-[70vh] bg-slate-100 text-[#ffffff] flex items-center px-5 py-16'>
+      <section className=' h-[60vh] bg-slate-100 text-[#ffffff] flex items-center px-5 py-16'>
         <div className='flex flex-col items-center h-full rounded-2xl w-full bg-[radial-gradient(circle,#000000_0%,#000000_25%,#0a0d0f_25%,#0a0d0f_50%,#141a1f_50%,#141a1f_75%,#1f2933_75%,#1f2933_100%)]'>
           <p className=' text-4xl mb-5 mt-24'>Ready to transform your team?</p>
-          <p className=' max-w-[600px] text-center mb-4'>Join thousands of forward-thinking organizations creating healthier, more productive workplaces with Ciyfr.</p>
+          <p className=' max-w-[600px] text-center mb-6'>Join thousands of forward-thinking organizations creating healthier, more productive workplaces with Ciyfr.</p>
           <Button className=' bg-[#6366f1] h-13 w-[194px]'>
             Book Demo
             <ArrowRight className=' h-4 w-4 '/>

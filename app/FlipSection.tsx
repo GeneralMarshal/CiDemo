@@ -6,11 +6,11 @@ const FlipSection = () => {
     <div className="w-full p-5 pt-[100px] min-h-screen">
       {/* page 1 */}
       <section className="flex flex-col h-screen w-full rounded-3xl justify-center bg-[#faf5ff] sticky top-0 z-10">
-        <p className="text-5xl text-center mt-[90px] mb-10">Leadership Teams</p>
+        <p className="text-6xl text-center mt-[90px] mb-10">Leadership Teams</p>
         <div className="flex items-center w-full h-full text-[rgb(75,85,99)]">
           <div className="w-5/11 flex items-center flex-col gap-4 text-sm leading-[20px] font-[400]">
             <div>
-              <p className="max-w-[350px]">
+              <p className="max-w-[350px] mb-4">
                 Gain a panoramic view of organizational health with early warning systems for team performance, engagement, and potential attrition.
               </p>
               <ul className="leading-[30px] text-xs max-w-[350px]">
@@ -38,13 +38,13 @@ const FlipSection = () => {
       {/* page 2 */}
       <section className="flex flex-col h-screen w-full rounded-3xl justify-center bg-[#e0e7ff] sticky top-0 z-20">
         <div className="flex items-center px-20 py-10 w-full h-full text-[rgb(75,85,99)]">
-          <div className="w-7/11 h-full flex items-end object-contain">
+          <div className="w-7/11 h-full flex items-end pb-8 object-contain">
             <img src="/images/engineeringContainer.png" className="w-full" alt="" />
           </div>
-          <div className="w-5/11 flex justify-center items-center h-full flex-col gap-4 text-sm leading-[20px] font-[400]">
+          <div className="w-5/11 px-6 flex justify-center items-center h-full flex-col gap-4 text-sm leading-[20px] font-[400]">
             <div>
-              <p className="text-5xl mt-[90px] mb-10 text-left">Engineering Teams</p>
-              <p className="max-w-[350px]">
+              <p className="text-6xl mt-[90px] mb-10 text-left">Engineering Teams</p>
+              <p className="max-w-[350px] mb-4">
                 Gain a panoramic view of organizational health with early warning systems for team performance, engagement, and potential attrition.
               </p>
               <ul className="leading-[30px] text-xs max-w-[350px]">
@@ -71,10 +71,10 @@ const FlipSection = () => {
         <div className="flex items-center px-20 pt-10 w-full h-full text-[rgb(75,85,99)]">
           <div className="w-5/11 flex items-center flex-col gap-4 text-sm leading-[20px] font-[400]">
             <div>
-              <p className="text-5xl mt-[90px] mb-10 text-left">
+              <p className="text-6xl mt-[90px] mb-10 text-left">
                 Remote <br /> and Hybrid Teams
               </p>
-              <p className="max-w-[350px]">
+              <p className="max-w-[350px] mb-4">
                 Gain a panoramic view of organizational health with early warning systems for team performance, engagement, and potential attrition.
               </p>
               <ul className="leading-[30px] text-xs max-w-[350px]">

@@ -15,7 +15,7 @@ export default function RotatingText() {
   }, [])
 
   return (
-    <p className="font-bold text-6xl">
+    <p className="font-semibold text-6xl">
       Your organisation&rsquo;s neural network:{" "}
       <span className="inline-flex overflow-hidden h-[1.5em] align-baseline">
         <span
