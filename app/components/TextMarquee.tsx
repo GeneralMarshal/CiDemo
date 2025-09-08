@@ -12,7 +12,7 @@ function MarqueeRow({ items, speed, reverse }: { items: string[]; speed: string;
         {items.concat(items).map((item, i) => (
           <span
             key={i}
-            className="text-xl  text-[#6b7280] px-4"
+            className="text-2xl font-500 text-[#6b7280] px-4"
           >
             {item}
           </span>

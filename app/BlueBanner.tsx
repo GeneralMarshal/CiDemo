@@ -5,7 +5,7 @@ const BlueBanner = () => {
   return (
     <section className='relative flex h-screen bg-[#111827] text-[#ffffff] p-[80px] overflow-hidden'>
         <div className='relative w-3/5'>
-            <div className='relative text-6xl font-semibold mb-4 '>
+            <div className='relative text-6xl font-semibold mb-6 '>
                 <img src="/icons/3stripes.svg" className=" absolute top-[-40px] left-[-30px] " alt="" />
                 <span className=' text-[#4f46e5]'>Intelligent</span> features for modern teams
             </div>

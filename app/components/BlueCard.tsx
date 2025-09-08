@@ -7,10 +7,10 @@ const BlueCard = () => {
       <div className='flex items-center mb-6 justify-center bg-[#2d1f6b] rounded-lg w-[52px] h-[52px]'>
         <Menu/>
       </div>
-      <p className=' font-semibold text-4xl mb-4'>
+      <p className=' font-semibold text-3xl mb-4'>
         Predictive Analysis
       </p>
-      <p>
+      <p className=' text-sm leading-[26px]'>
         Identify emerging patterns before they become issues. Our Ai detects subtle signs of burnouts, team friction, and productivity blockers.
       </p>
     </div>

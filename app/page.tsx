@@ -13,20 +13,16 @@ import Footer from '@/components/Footer'
 import Image from 'next/image'
 const page = () => {
   return (
-    <div>
+    <div className=' font-poppins'>
       <Header/>
       <section className=' flex mt-16 px-7'>
         <div className=' w-1/2'>
           <div className="text-6xl w-full font-bold flex flex-col items-baseline gap-2 mb-4">
             <div>
-              Your organisation's neural 
-            </div>
-            <div className='flex gap-6'>
-              network: 
-              <RotatingText />
+               <RotatingText />
             </div>
           </div>
-          <p className='text-[#4b5563] w-[75%]'>
+          <p className='text-[#4b5563] w-[75%] leading-[29.25px] '>
             Predictive intelligence that acts as your company's nervous system sensing burnout signals, forecasting productivity patterns, and building resilient teams through data-driven insights.
           </p>
           <Button className=' flex gap-2 bg-[#6366f1] h-12 w-[190px] py-2 text-sm font-light mt-16 text-[#ffffff]'>
@@ -35,9 +31,8 @@ const page = () => {
           </Button>              
         </div>
         <div className='flex  justify-center'>
-          <Image src="/images/container.png" alt="container-img" width={540} height={348} />
+          <Image src="/images/percentageContainer.png" alt="container-img" width={540} height={348} className=' object-contain'/>
         </div>
-
       </section>
       <div className=' flex mx-7 pt-[100px] gap-4 overflow-hidden'>
           <p className=' font-semibold text-2xl whitespace-nowrap'>Backed by the best:</p>

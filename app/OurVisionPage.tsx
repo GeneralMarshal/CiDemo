@@ -36,12 +36,12 @@ const OurVisionPage = () => {
                    {" future of work"}
                  </span>
                 </p>
-              <p className=' mb-8'>
+              <p className=' mb-8 text-[#4b5563]'>
                 We believe work environments should nurture human potential, not
                 deplete it. Our platform gives leaders unprecedented visibility into team
                 dynamics, enabling them to create conditions where people thrive.
               </p>
-              <p>
+              <p className=' text-[#4b5563]'>
                 Through subtle patterns in communication, workload, and collaboration,
                 our AI identifies emerging issues before they impact individuals or teams
                 —creating a new paradigm for responsive, empathetic leadership.

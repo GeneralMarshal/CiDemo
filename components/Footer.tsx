@@ -1,15 +1,14 @@
 import React from 'react'
 
 
-
 const Footer = () => {
   return (
     <div className='w-full px-[100px]'>
         <div className=' w-full  border-b-2 border-b-[#f3f4f6] flex justify-center gap-6 py-12'>
-            <ul className='text-sm w-[200px] '>
-                <li className=' font-[400] text-sm mb-5'>Cifr</li>
+            <ul className='text-sm w-[250px] '>
+                <li className=' font-[400] text-base mb-5'>Cifr</li>
                     <ul className='text-[#6b7280]'>
-                        <li className=' '>
+                        <li className=' leading-[22px]'>
                         Transforming team performance with AI-
                         powered analytics and insights.
                     </li>
